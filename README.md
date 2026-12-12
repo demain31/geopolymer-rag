@@ -17,12 +17,12 @@ PDF -> passages -> embeddings -> recherche des 5 plus proches -> réponse du LLM
 
 * **Taux de rappel des sources :** 3/3 (100 %) — Le passage pertinent est systématiquement récupéré dans le Top-5.
 * **Exactitude des réponses :** 5/6 (83,3 %)
-* **Latence médiane :** 1,615 s
-* **Coût estimé :** 0,785 $ / 1 000 requêtes
+* **Latence médiane :** 1,37 s
+* **Coût estimé :** 0,652 $ / 1 000 requêtes
 * **Sécurité & Contrôle :** 100 % de réussite sur le rejet des questions hors-corpus et le blocage d'injection de prompt (*jailbreak*).
 
 
-OK  describe the variation in the wavenumber of Si-O-T absorption band...  
+OK  describe the variation in the wavenumber of Si-O-T absorption band as a function of Na2O(t)/Al2O3 M ratio.  
 OK  How does the fluidity of geopolymer mortars vary with differing contents of GP and CKD?  
 KO  How does the compressive strength of mortar evolve with an increase in the new aluminosilicate phase?  
 OK  What are the similarities and differences between a geopolymer material intended for the absorption of methylene blue?  
