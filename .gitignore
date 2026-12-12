@@ -1,6 +1,5 @@
 .env
 data/
-index/
 .venv/
 __pycache__/
 results.csv
