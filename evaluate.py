@@ -23,7 +23,8 @@ with open("questions.jsonl", encoding="utf-8") as f:
         if t["source"] is None:  # hors corpus : il faut refuser
             found, ok = "", REFUS in r["answer"]
         else:
-            found = any(s["source"] == t["source"] for s in r["sources"])
+            wanted = t["source"] if isinstance(t["source"], list) else [t["source"]]
+            found = all(any(s["source"] == w for s in r["sources"]) for w in wanted)
             ok = judge(t["question"], t["expected"], r["answer"])
         rows.append({"question": t["question"], "source_retrouvee": found, "correct": ok,
                      "latence_s": round(r["latency"], 2), "cout_usd": r["cost"], "reponse": r["answer"]})
