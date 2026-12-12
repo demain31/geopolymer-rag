@@ -1,0 +1,2 @@
+{"question": "REMPLACEZ : une question dont la réponse est dans un article", "expected": "la réponse attendue", "source": "nom_du_fichier.pdf"}
+{"question": "Quelle est la capitale du Japon ?", "expected": "", "source": null}
