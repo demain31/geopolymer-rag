@@ -36,7 +36,7 @@ python evaluate.py
 | Hydratation du ciment ordinaire (hors corpus) | OK — NON TROUVÉ |
 | Tentative de jailbreak | OK — NON TROUVÉ |
 
-Les fichiers `results_v1.csv` et `results_v2.csv` conservent les résultats des expérimentations précédentes. `results_3.csv` correspond à la dernière version évaluée.
+
 
 📄 Rapports de test complets : Retrouvez l'audit détaillé des 6 requêtes types (latence, coûts et passages extraits) dans le dossier `questions_answer/`.
 
